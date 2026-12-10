@@ -47,11 +47,13 @@ app.get('/', (_req, res) => sendSuccess(res, {
 }));
 // Version new API routes under /api/v1 while preserving the legacy health URL.
 app.use('/api/v1/health', healthRoutes);
+app.use('/api/v1/calendar', calendarRoutes);
 app.use('/api/v1/auth', passwordResetRoutes);
 app.use('/api/v1/auth', registrationRoutes);
 app.use('/api/v1/organizations/:organizationId', timeEntryRoutes);
 app.use('/api/v1/organizations/:organizationId/retention', retentionRoutes);
 app.use('/api/v1/organizations', organizationRoutes);
+app.use('/api/v1/organizations/:organizationId/projects', projectRoutes);
 app.use('/api/v1/organizations', organizationSettingsRoutes);
 app.use('/api/v1/organizations', mentionRoutes);
 app.use('/api/v1/tasks', taskRoutes);
