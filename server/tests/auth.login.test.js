@@ -5,7 +5,7 @@ import jwt from 'jsonwebtoken';
 
 process.env.NODE_ENV = 'test';
 process.env.DATABASE_URL = process.env.DATABASE_URL || 'postgresql://user:pass@localhost:5432/devflow_test?schema=public';
-process.env.JWT_SECRET = process.env.JWT_SECRET || 'test_jwt_secret_that_is_at_least_32_chars_long';
+process.env.JWT_SECRET = process.env.JWT_SECRET || '9f8e7d6c5b4a39281726354453627180abcdef1234567890';
 process.env.JWT_EXPIRES_IN = '1h';
 process.env.CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
 
